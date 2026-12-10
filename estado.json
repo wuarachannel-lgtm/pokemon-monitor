@@ -4912,7 +4912,23 @@
    "nombre": "Pokémon TCG: Scarlet & Violet-Destined Rivals Pokémon Center Elite Trainer Box & Premium Binder Bundle",
    "precio": 97.99,
    "url": "https://www.pokemoncenter.com/product/BUNDLE1196/pokemon-tcg-scarlet-and-violet-destined-rivals-pokemon-center-elite-trainer-box-and-premium-binder-bundle"
+  },
+  "BUNDLE1225": {
+   "disponible": true,
+   "etiqueta_nuevo": true,
+   "moneda": "USD",
+   "nombre": "Pokémon TCG: 30th Celebration Sylveon ex Box, Booster Bundle & LEGO® Pokémon™ Red Bundle",
+   "precio": 128.92,
+   "url": "https://www.pokemoncenter.com/product/BUNDLE1225/pokemon-tcg-30th-celebration-sylveon-ex-box-booster-bundle-and-lego-pokemon-red-bundle"
+  },
+  "BUNDLE1227": {
+   "disponible": true,
+   "etiqueta_nuevo": true,
+   "moneda": "USD",
+   "nombre": "Pokémon TCG: 30th Celebration Greninja ex Box, Booster Bundle & LEGO® Pokémon™ Red Bundle",
+   "precio": 128.92,
+   "url": "https://www.pokemoncenter.com/product/BUNDLE1227/pokemon-tcg-30th-celebration-greninja-ex-box-booster-bundle-and-lego-pokemon-red-bundle"
   }
  },
- "ultima_revision": "2026-12-09T10:47:11+00:00"
+ "ultima_revision": "2026-12-10T01:31:31+00:00"
 }
